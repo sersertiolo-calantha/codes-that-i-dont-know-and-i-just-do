@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agony Mith's Home Stuff</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('../../Pictures/Mugi nekozane.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed; font-size: clamp(16px, 1.4vw, 21px);">
+
+    <header>
+        <h1 style="color: rgb(151, 0, 139, 0.671); text-align: center;">Welcome to my Personal Website!</h1>
+        <h2 style="text-align: center;"><strong>Feel free to look around!</strong></h2>
+    </header>
+
+        <!-- This is a comment in HTML -->
+
+            <h2 style="text-align: center;">    
+                <strong>About Me</strong>
+            </h2>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Hello! My name is <strong>Agony Mith</strong></p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;"><strong><span id="age"></span>-year-old</strong></p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Artist</p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Game Enthusiast</p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Rookie Coder</p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Rookie Chess Player</p>
+            <p style="font-family: 'Comic Sans MS'; text-align: center;">Music Lover</p>   
+
+
+
+            <h3 style="text-align: center;">What I Like</h3>
+            <ul style="width: fit-content; margin: 0 auto; font-family: 'Comic Sans MS';">
+                <li style="color: rgb(197, 2, 181);">Playing video games</li>
+                <li style="color: rgb(197, 2, 181);">Chess</li>
+                <li style="color: rgb(197, 2, 181);">Listening to music</li>
+                <li style="color: rgb(197, 2, 181);">Coding</li>
+                <li style="color: rgb(197, 2, 181);">Sleeping</li>
+                <li style="color: rgb(197, 2, 181);">Eating</li>
+                <li style="color: rgb(197, 2, 181);">The color purple</li>
+            </ul>
+            <h3 style="text-align: center;">My Interests</h3>
+            <ul style="width: fit-content; margin: 0 auto; font-family: 'Comic Sans MS';">
+                <li style="color: rgb(0, 183, 255);">Technology</li>
+                <li style="color: rgb(0, 183, 255);">Science</li>
+                <li style="color: rgb(0, 183, 255);">Space</li>
+                <li style="color: rgb(0, 183, 255);">Music</li>
+            </ul>
+
+            <h3 style="text-align: center;">My Favorite Foods</h3>
+            <ul style="width: fit-content; margin: 0 auto; font-family: 'Comic Sans MS';">
+                <li style="color: rgb(250, 225, 4);">Spaghetti</li>
+                <li style="color: rgb(250, 123, 4);">Burgers</li>
+                <li style="color: rgb(141, 160, 187);">Ice Cream</li>
+                <li style="color: rgb(199, 113, 0);">Fried Chicken</li>
+                <li style="color: rgb(197, 2, 181);">Fries</li>
+                <li style="color: rgb(172, 4, 250);">Anything Edible</li>
+            </ul>
+
+            <h3 style="text-align: center;">My Social Media Profiles</h3>
+            <ul style="width: fit-content; margin: 0 auto; font-family: 'Segoe Print';">
+                <li style="color: rgb(250, 4, 4);"><a href="https://github.com/sersertiolo-calantha">GitHub</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.facebook.com/profile.php?id=61595911216645">Facebook</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.youtube.com/@xantheami">YouTube</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.instagram.com/nuh_uh_art/">Instagram</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.linkedin.com/in/agony-mith-ago11">LinkedIn</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.chess.com/member/pockolop">Chess.com</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://lichess.org/@/pockolop">Lichess</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://ph.pinterest.com/sersertiolo/">Pinterest</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.roblox.com/users/4607112660/profile">Roblox</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.twitch.tv/sersertiolo">Twitch</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://steamcommunity.com/id/agonymith17/">Steam</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.reddit.com/user/agony_mith">Reddit</a></li>
+                <li style="color: rgb(250, 4, 4);"><a href="https://www.tiktok.com/@sersertiolo?lang=en">Tiktok</a></li>
+                <li style="color: rgb(250, 4, 4);">Gmail: calanthahanami@gmail.com</li>
+                <li style="color: rgb(250, 4, 4);">Discord: qgonie</li>
+            </ul>
+
+            <!-- This script below is for calculating age on one specific line -->
+        
+<script>
+  const birthday = new Date(2008, 10, 28); // Replace with your birthday; month is 0–11
+  const today = new Date();
+
+  let age = today.getFullYear() - birthday.getFullYear();
+  if (
+    today.getMonth() < birthday.getMonth() ||
+
+    (today.getMonth() === birthday.getMonth() &&
+      today.getDate() < birthday.getDate())
+  ) {
+    age--;
+  }
+
+  document.getElementById("age").textContent = age;
+</script>
+
+</body>
+</html>
